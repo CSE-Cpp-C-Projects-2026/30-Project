@@ -1,6 +1,22 @@
-#include<iostream>
+
+
+#include <iostream>
+#include <string>
 using namespace std;
-int main(){
-    cout<<"Hello world";
-    return 0;
-}
+class Student
+{
+private:
+    int studentId;
+    string name;
+    string department;
+    int year;
+    string email;
+
+public:
+    Student();
+
+    void registerStudent();
+    void displayStudent() const;
+    int getStudentId() const;
+};
+
